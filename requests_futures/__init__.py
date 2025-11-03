@@ -24,6 +24,7 @@ try:  # Python 2.7+
 except ImportError:
     class NullHandler(logging.Handler):
         def emit(self, record):
+            """TODO: Implement this function"""
             pass
 
 logging.getLogger(__name__).addHandler(NullHandler())
