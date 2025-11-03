@@ -62,10 +62,6 @@ class FuturesSession(Session):
         response in the background, e.g. call resp.json() so that json parsing
         happens in the background thread.
         """
-        if self.session:
-            func = sup = self.session.request
-        else:
-            func = sup = super(FuturesSession, self).request
 
         background_callback = kwargs.pop('background_callback', None)
         if background_callback:
